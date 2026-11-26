@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Supplied university assignment brief (not part of the portfolio source)
+/65796_Parallel_Distributed_Computing_Software_Engineering_Department.pdf
+
+# Production build
+dist/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Editor and operating system files
+.DS_Store
+Thumbs.db
+*.log
+
+# Test and local review artifacts
+.playwright-mcp/
+.impeccable/review/
+.impeccable/questions/
+.impeccable/mocks/
