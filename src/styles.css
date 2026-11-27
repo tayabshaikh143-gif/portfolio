@@ -1114,8 +1114,9 @@ section[id] {
 }
 
 .focus-map__photo {
-  width: 58px;
-  height: 58px;
+  width: 64px;
+  height: 64px;
+  border: 1px solid var(--line-on-ink-strong);
   border-radius: 50%;
   object-fit: cover;
 }
@@ -1391,6 +1392,35 @@ section[id] {
   font-weight: 500;
   line-height: 1.42;
   letter-spacing: -0.025em;
+}
+
+.about__aside {
+  display: flex;
+  max-width: 420px;
+  flex-direction: column;
+  gap: clamp(1.5rem, 3vw, 2rem);
+}
+
+.about__portrait {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+}
+
+.about__portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.about__portrait figcaption {
+  padding: 0.7rem 0.9rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.68rem;
+  line-height: 1.45;
 }
 
 .about__facts {

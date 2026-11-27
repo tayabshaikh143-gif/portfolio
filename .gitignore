@@ -22,3 +22,8 @@ Thumbs.db
 .impeccable/review/
 .impeccable/questions/
 .impeccable/mocks/
+
+.vercel
+
+# Raw portrait sources; optimized WebP files live in public/images/profile
+/images/

@@ -23,8 +23,11 @@ export const profile = {
   experience: "Freelance Video Editor",
   availability:
     "Open to internships, collaborations, and opportunities to learn by building.",
-  photo: "", // e.g. "/images/tayab-shaikh.jpg"
-  photoAlt: "Portrait of Tayab Shaikh",
+  photo: "",
+  photoAlt: "Headshot of Tayab Shaikh wearing a dark suit.",
+  photoPortrait: "/images/profile/tayab-shaikh-portrait.webp",
+  photoPortraitAlt:
+    "Black-and-white portrait of Tayab Shaikh standing with his arms crossed, wearing a dark suit.",
   resume: "/Tayab-Shaikh-CV.pdf",
   resumePreview: "/resume.html",
   resumeUpdated: "November 2026",
@@ -36,7 +39,7 @@ export const profile = {
     title: "Tayab Shaikh | Software Engineering Student",
     description:
       "Portfolio of Tayab Shaikh, a Software Engineering student at the University of Sindh, Jamshoro, with an interest in AI, machine learning, and web development.",
-    url: "",
+    url: "https://tayab-shaikh-portfolio.vercel.app/",
   },
 };
 

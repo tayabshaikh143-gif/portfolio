@@ -6,7 +6,8 @@ The site is built as a real, long-term portfolio, not a static assignment mockup
 
 ## Live site and source
 
-- **Live URL:** _Add the Vercel or Netlify production URL here after deployment._
+- **Live URL:** <https://tayab-shaikh-portfolio.vercel.app/>
+- **Vercel project:** <https://vercel.com/tayab-shaikh/portfolio>
 - **GitHub repository:** <https://github.com/tayabshaikh143-gif/portfolio>
 - **Local development:** `http://localhost:5173`
 
@@ -17,6 +18,7 @@ The site is built as a real, long-term portfolio, not a static assignment mockup
 - A featured UPMS case study covering context, role, scope, design decisions, open questions, and next steps, with a link to the live repository
 - Three project cards: UPMS, this portfolio, and freelance video editing, including a real screenshot of the current portfolio build
 - A four-image UPMS build gallery in the case study showing the admin dashboard, passenger booking, staff boarding console, and e-ticket receipt
+- A real black-and-white portrait in the About section, alongside the `TS` monogram focus map
 - A generated one-page CV with both a PDF download and a browser preview
 - Connected GitHub and Instagram profiles, with an honest empty state for awards until verifiable milestones are available
 - Functional contact form that prepares a pre-filled email without a backend or data collection
@@ -86,7 +88,8 @@ The page is deliberately data-driven. Most content changes should only require e
 Edit `src/data/profile.js`:
 
 ```js
-photo: "/images/tayab-shaikh.jpg",
+photo: "", // leave empty to show the TS monogram in the focus map
+photoPortrait: "/images/profile/tayab-shaikh-portrait.webp",
 socials: {
   github: "https://github.com/tayabshaikh143-gif",
   instagram: "https://www.instagram.com/ttxplays/",
@@ -96,7 +99,8 @@ site: {
 },
 ```
 
-- Add a profile photograph to `public/images/` and set `profile.photo` to its public path. Until then, the site uses a monogram avatar. Update `photoAlt` too.
+- The About portrait lives at `public/images/profile/tayab-shaikh-portrait.webp` and is set through `profile.photoPortrait`. Replace it with a high-quality portrait and update `photoPortraitAlt` too.
+- The focus map deliberately uses the `TS` monogram while `profile.photo` is empty. Set `profile.photo` to a small square avatar and update `photoAlt` if you want a photo inside the focus map instead.
 - GitHub and Instagram are connected. Update their URLs in `profile.socials` if either profile changes. LinkedIn is intentionally not shown.
 - Update the email, university, department, degree, expected graduation, availability statement, CV path, or CV update date in the same file.
 
@@ -142,7 +146,7 @@ The current PDF was generated from `resume.html` using the information supplied 
 
 These are intentionally not invented in the current build:
 
-- [ ] A profile photograph
+- [x] A profile photograph
 - [x] Real UPMS screenshots for the case study
 - [ ] Any completed awards or recognitions
 - [ ] A production live URL
@@ -166,6 +170,16 @@ When a fact is not available, keep the honest placeholder. A portfolio is strong
 - The mobile layout uses safe-area insets and avoids disabling browser zoom.
 
 ## Deploy with Vercel
+
+The portfolio is live on Vercel at <https://tayab-shaikh-portfolio.vercel.app/> under the project <https://vercel.com/tayab-shaikh/portfolio>.
+
+Vercel's Git integration is not connected yet. Until it is, deploy updates from this folder with:
+
+```bash
+npx vercel --prod
+```
+
+After connecting the GitHub account in Vercel, run `npx vercel git connect` to enable automatic deployments on every push to `main`.
 
 1. Use the existing public repository: <https://github.com/tayabshaikh143-gif/portfolio>.
 2. Sign in to Vercel and choose **Add New → Project**.
@@ -216,13 +230,13 @@ Do not commit passwords, API keys, tokens, or private information. This project 
 - [x] Contact section with direct email and mailto-based form
 - [x] Header, mobile menu, footer, working section links, and copyright
 - [x] GitHub repository published
-- [ ] Vercel or Netlify deployment connected and live
+- [x] Vercel deployment live at <https://tayab-shaikh-portfolio.vercel.app/>
 
 ## Design notes
 
 The visual direction is **Field Index**: a working index for an engineer in formation. It uses warm stone paper, deep forest ink, signal orange, display typography from Bricolage Grotesque, body typography from Schibsted Grotesk, numbered rails, and schematic project covers. The design intentionally avoids dashboard-style skill bars, fake metrics, sponsored claims, and generic card walls.
 
-The UPMS cover, video project cover, focus map, and monogram are original HTML/CSS/SVG work. The UPMS case-study gallery and the portfolio project cover are real screenshots of the working builds. The missing profile photograph remains a designed placeholder rather than invented media.
+The UPMS cover, video project cover, focus map, and monogram are original HTML/CSS/SVG work. The About portrait is a real black-and-white photograph of Tayab, and the UPMS case-study gallery and portfolio project cover are real screenshots of the working builds.
 
 ## Credits
 
