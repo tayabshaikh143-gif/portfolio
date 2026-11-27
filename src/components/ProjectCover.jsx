@@ -3,7 +3,7 @@ function UpmsCover() {
     <div className="cover cover--upms">
       <div className="cover__top">
         <span>Project 01 / UPMS</span>
-        <span>Concept diagram</span>
+        <span>System overview</span>
       </div>
 
       <div className="upms-map">
@@ -40,7 +40,7 @@ function UpmsCover() {
 
       <div className="cover__bottom">
         <span>Route-first architecture</span>
-        <span>Academic project</span>
+        <span>In development</span>
       </div>
     </div>
   );

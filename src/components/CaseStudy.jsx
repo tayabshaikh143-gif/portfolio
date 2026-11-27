@@ -102,6 +102,30 @@ export default function CaseStudy() {
               </ul>
             </section>
 
+            {study.screenshots?.length ? (
+              <section
+                className="case-study__block"
+                aria-labelledby="screenshots-title"
+              >
+                <h3 id="screenshots-title">Screenshots from the build</h3>
+                <div className="case-study__screenshots">
+                  {study.screenshots.map((shot) => (
+                    <figure key={shot.src}>
+                      <img
+                        src={shot.src}
+                        alt={shot.alt}
+                        width={shot.width}
+                        height={shot.height}
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <figcaption>{shot.caption}</figcaption>
+                    </figure>
+                  ))}
+                </div>
+              </section>
+            ) : null}
+
             <section
               className="case-study__block"
               aria-labelledby="decisions-title"

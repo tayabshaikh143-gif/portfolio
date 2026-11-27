@@ -38,7 +38,7 @@ export const projects = [
       },
     ],
     coverAlt:
-      "Concept cover for UPMS showing a schematic route with stops and a journey ticket.",
+      "System overview cover for UPMS showing a schematic route with stops and a journey ticket.",
   },
   {
     id: "portfolio",
@@ -112,6 +112,36 @@ export const upmsCaseStudy = {
     "Vendor applications and service management",
     "Journey-based ticket and token system",
     "Passenger boarding management",
+  ],
+  screenshots: [
+    {
+      src: "/images/upms/dashboard.webp",
+      alt: "UPMS admin dashboard with counts for routes, stops, buses, vendors, trips, and bookings above an upcoming trips table.",
+      caption: "Admin dashboard — the whole transport network at a glance.",
+      width: 1440,
+      height: 900,
+    },
+    {
+      src: "/images/upms/book-trip.webp",
+      alt: "UPMS passenger booking page showing available trips with fares, departure times, seat availability, and Book a seat actions.",
+      caption: "Passenger booking — choose a trip and reserve a seat.",
+      width: 1440,
+      height: 900,
+    },
+    {
+      src: "/images/upms/boarding-console.webp",
+      alt: "UPMS staff boarding console with trip selection, an offline ticket form, and passenger boarding statuses.",
+      caption: "Staff boarding console — check-ins and offline cash tickets.",
+      width: 1440,
+      height: 939,
+    },
+    {
+      src: "/images/upms/ticket-receipt.webp",
+      alt: "UPMS e-ticket receipt showing a booking reference, passenger, journey, departure, payment status, and total fare.",
+      caption: "E-ticket receipt — a confirmed journey record.",
+      width: 1440,
+      height: 900,
+    },
   ],
   facts: [
     { label: "Project", value: "University Point Management System" },

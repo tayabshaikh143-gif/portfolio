@@ -16,6 +16,7 @@ The site is built as a real, long-term portfolio, not a static assignment mockup
 - Required sections: home, about, career objective, education, technical skills, projects, project case study, experience and training, achievements and awards, résumé, social profiles, contact, and navigation/footer
 - A featured UPMS case study covering context, role, scope, design decisions, open questions, and next steps, with a link to the live repository
 - Three project cards: UPMS, this portfolio, and freelance video editing, including a real screenshot of the current portfolio build
+- A four-image UPMS build gallery in the case study showing the admin dashboard, passenger booking, staff boarding console, and e-ticket receipt
 - A generated one-page CV with both a PDF download and a browser preview
 - Connected GitHub and Instagram profiles, with an honest empty state for awards until verifiable milestones are available
 - Functional contact form that prepares a pre-filled email without a backend or data collection
@@ -115,6 +116,7 @@ Skill rules currently reflected in the design:
 
 Edit `src/data/projects.js`.
 
+- The UPMS case-study gallery uses real screenshots from the working app, stored in `public/images/upms/`. The project cover remains an original system-overview graphic. To replace the gallery, copy fresh screenshots from `D:\Tayab Shaikh\UPMS\docs\screenshots`, export them as WebP at 1440px wide, and update the image dimensions and captions in `src/data/projects.js`.
 - The portfolio project card uses `public/images/portfolio-preview.webp` as a real screenshot of the current build. To replace it, capture a fresh screenshot at 1440×930, export it as WebP, save it there, and update `coverImageWidth` / `coverImageHeight` in `src/data/projects.js`.
 - Add real public links to a project's `links` array only when they are live. Internal links use `internal: true`.
 - UPMS is now linked to its public repository and marked as in development. Keep its status, stack, features, and case study details current as implementation continues.
@@ -141,7 +143,7 @@ The current PDF was generated from `resume.html` using the information supplied 
 These are intentionally not invented in the current build:
 
 - [ ] A profile photograph
-- [ ] Real UPMS screenshots for the project card and case study
+- [x] Real UPMS screenshots for the case study
 - [ ] Any completed awards or recognitions
 - [ ] A production live URL
 - [ ] Verified dates for the freelance video editing work, if they should be shown
@@ -220,7 +222,7 @@ Do not commit passwords, API keys, tokens, or private information. This project 
 
 The visual direction is **Field Index**: a working index for an engineer in formation. It uses warm stone paper, deep forest ink, signal orange, display typography from Bricolage Grotesque, body typography from Schibsted Grotesk, numbered rails, and schematic project covers. The design intentionally avoids dashboard-style skill bars, fake metrics, sponsored claims, and generic card walls.
 
-The UPMS and video project covers, the focus map, and the monogram are original HTML/CSS/SVG work. The portfolio project cover is a real screenshot of the current build. Missing photographs and project screenshots remain clearly represented by designed placeholders rather than invented media.
+The UPMS cover, video project cover, focus map, and monogram are original HTML/CSS/SVG work. The UPMS case-study gallery and the portfolio project cover are real screenshots of the working builds. The missing profile photograph remains a designed placeholder rather than invented media.
 
 ## Credits
 
