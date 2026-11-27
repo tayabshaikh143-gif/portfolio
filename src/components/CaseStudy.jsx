@@ -1,5 +1,6 @@
 import {
   FiArrowLeft,
+  FiArrowUpRight,
   FiCreditCard,
   FiMap,
   FiUserCheck,
@@ -44,10 +45,24 @@ export default function CaseStudy() {
               ))}
             </dl>
 
-            <a className="text-link text-link--light" href="#projects">
-              <FiArrowLeft aria-hidden="true" />
-              Back to all projects
-            </a>
+            <div className="case-study__aside-links">
+              {study.repo ? (
+                <a
+                  className="text-link text-link--light"
+                  href={study.repo}
+                  target="_blank"
+                  rel="noreferrer noopener"
+                >
+                  View source on GitHub
+                  <FiArrowUpRight aria-hidden="true" />
+                </a>
+              ) : null}
+
+              <a className="text-link text-link--light" href="#projects">
+                <FiArrowLeft aria-hidden="true" />
+                Back to all projects
+              </a>
+            </div>
           </div>
 
           <Reveal className="case-study__content" amount={0.04} y={18}>
@@ -69,9 +84,9 @@ export default function CaseStudy() {
 
             <section
               className="case-study__block"
-              aria-labelledby="planned-scope-title"
+              aria-labelledby="core-scope-title"
             >
-              <h3 id="planned-scope-title">Planned scope</h3>
+              <h3 id="core-scope-title">Core scope</h3>
               <ul className="case-study__features">
                 {study.features?.map((feature, index) => {
                   const Icon = featureIcons[index] || FiMap;

@@ -84,7 +84,7 @@ function FeaturedProject({ project }) {
         </div>
 
         <div className="project__scope">
-          <h4>Planned scope</h4>
+          <h4>Core scope</h4>
           <ul>
             {project.features.map((feature) => (
               <li key={feature}>{feature}</li>

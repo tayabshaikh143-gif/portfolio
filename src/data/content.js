@@ -162,19 +162,6 @@ export const experience = [
   },
 ];
 
-export const certifications = {
-  intro:
-    "A record of completed learning. Nothing is listed here until a course or credential has actually been completed.",
-  status: "No external certifications listed yet.",
-  current: [
-    "University coursework in Software Engineering at the University of Sindh, Jamshoro.",
-    "Self-directed practice with JavaScript, React.js, HTML, CSS, and MySQL.",
-    "Currently learning Node.js, Express.js, and Python.",
-  ],
-  note:
-    "Completed courses, workshops, and verifiable certificates will be added here as they are finished.",
-};
-
 export const achievements = {
   intro:
     "An honest record of milestones, awards, and recognitions. No claim has been invented for this page.",
@@ -182,7 +169,7 @@ export const achievements = {
   body:
     "Right now, my focus is on building the foundations, completing my degree, and publishing real work. This space is reserved for milestones that can be verified when they happen.",
   next: [
-    "Build and publish the University Point Management System.",
+    "Complete and release the University Point Management System.",
     "Complete relevant professional courses when the right ones are available.",
     "Continue developing a strong base for AI and machine learning.",
   ],

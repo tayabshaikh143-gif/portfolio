@@ -212,7 +212,7 @@ Tune globally in `presets.js`; tune locally only when a layout needs it.
 | Project cards | `Projects.jsx` | `Reveal` + `Stagger` |
 | Case study | `CaseStudy.jsx` | `Reveal` |
 | Experience | `Experience.jsx` | `Stagger` + `Reveal` |
-| Credentials / résumé | `Certifications.jsx`, `Achievements.jsx`, `Resume.jsx` | `Reveal` |
+| Achievements / résumé | `Achievements.jsx`, `Resume.jsx` | `Reveal` |
 | Profiles | `Profiles.jsx` | `Stagger` + `StaggerItem` |
 | Contact | `Contact.jsx` | `Stagger` + `StaggerItem` |
 

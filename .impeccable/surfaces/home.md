@@ -37,10 +37,10 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 - Real: supplied biography, education, skills, current learning, email, and video editing experience.
 - Authored: project concept presentation, site copy, and UPMS case study narrative derived from the supplied concept. No fabricated achievements, links, certificates, or metrics.
 - Pictures: hand-built SVG/CSS project covers, monogram avatar, and a real screenshot of this portfolio once built. No stock photography.
-- Missing: photo, GitHub, LinkedIn, CV PDF, project screenshots. Show a designed placeholder or omit until provided. The PDF will be generated from supplied facts only.
+- Missing: profile photograph and real UPMS screenshots. Show a designed placeholder or omit until provided.
 
 ## Unresolved decisions
 
-- Final GitHub and LinkedIn URLs.
+- Final production URL.
 - A personal profile photograph.
 - Additional project details for the third card and future projects.

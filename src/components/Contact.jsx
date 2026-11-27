@@ -108,7 +108,7 @@ export default function Contact() {
   return (
     <Section
       id="contact"
-      number="13"
+      number="12"
       title="Contact"
       intro="If you are working on something thoughtful, or you have an opportunity to share, I would be glad to hear from you."
       className="contact"

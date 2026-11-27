@@ -61,18 +61,18 @@ export default function Footer() {
               ) : (
                 <li>GitHub link to be added</li>
               )}
-              {profile.socials.linkedin ? (
+              {profile.socials.instagram ? (
                 <li>
                   <a
-                    href={profile.socials.linkedin}
+                    href={profile.socials.instagram}
                     target="_blank"
                     rel="noreferrer noopener"
                   >
-                    LinkedIn
+                    Instagram
                   </a>
                 </li>
               ) : (
-                <li>LinkedIn link to be added</li>
+                <li>Instagram link to be added</li>
               )}
             </ul>
           </div>

@@ -29,8 +29,8 @@ export const profile = {
   resumePreview: "/resume.html",
   resumeUpdated: "November 2026",
   socials: {
-    github: "", // e.g. "https://github.com/username"
-    linkedin: "", // e.g. "https://www.linkedin.com/in/username"
+    github: "https://github.com/tayabshaikh143-gif",
+    instagram: "https://www.instagram.com/ttxplays/",
   },
   site: {
     title: "Tayab Shaikh | Software Engineering Student",
@@ -57,9 +57,8 @@ export const indexNav = [
   { number: "06", label: "Projects", href: "#projects" },
   { number: "07", label: "Case study", href: "#case-study" },
   { number: "08", label: "Experience", href: "#experience" },
-  { number: "09", label: "Certifications", href: "#certifications" },
-  { number: "10", label: "Achievements", href: "#achievements" },
-  { number: "11", label: "Résumé", href: "#resume" },
-  { number: "12", label: "Profiles", href: "#profiles" },
-  { number: "13", label: "Contact", href: "#contact" },
+  { number: "09", label: "Achievements", href: "#achievements" },
+  { number: "10", label: "Résumé", href: "#resume" },
+  { number: "11", label: "Profiles", href: "#profiles" },
+  { number: "12", label: "Contact", href: "#contact" },
 ];

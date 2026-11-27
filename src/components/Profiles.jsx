@@ -1,7 +1,7 @@
 import {
   FiArrowUpRight,
   FiGithub,
-  FiLinkedin,
+  FiInstagram,
   FiMail,
 } from "react-icons/fi";
 import { profile } from "../data/profile";
@@ -14,19 +14,21 @@ const profiles = [
     label: "GitHub",
     title: "Code and experiments",
     description:
-      "Project source code, practice work, and future experiments will live here once the profile is published.",
+      "Project source code, practice work, and experiments live here, including the UPMS repository and this portfolio.",
     href: profile.socials.github,
     icon: FiGithub,
+    readyLabel: "Open GitHub",
     pendingLabel: "Profile link to be added",
   },
   {
-    id: "linkedin",
-    label: "LinkedIn",
-    title: "Professional profile",
+    id: "instagram",
+    label: "Instagram",
+    title: "A more personal channel",
     description:
-      "A professional profile is being prepared. The verified link will appear here when it is ready.",
-    href: profile.socials.linkedin,
-    icon: FiLinkedin,
+      "A place for visual work and the things I am creating outside of code, linked here as my personal social profile.",
+    href: profile.socials.instagram,
+    icon: FiInstagram,
+    readyLabel: "Open Instagram",
     pendingLabel: "Profile link to be added",
   },
   {
@@ -45,9 +47,9 @@ export default function Profiles() {
   return (
     <Section
       id="profiles"
-      number="12"
-      title="GitHub & professional profiles"
-      intro="Where my work and professional identity can be found. Only verified links will be published here."
+      number="11"
+      title="GitHub & social profiles"
+      intro="Where my code, social presence, and direct contact details can be found. Only verified links are published here."
       className="profiles"
       tone="tint"
     >

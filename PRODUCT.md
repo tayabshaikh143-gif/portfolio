@@ -26,15 +26,15 @@ A clear-eyed student portfolio built around a real learning trajectory: solid so
 
 ## Operating Context
 
-Tayab is currently studying at the University of Sindh, Jamshoro, with expected graduation in December 2027. He works as a freelance video editor and is learning Node.js, Express.js, and Python. GitHub, LinkedIn, a profile photograph, and some project assets are not available yet. The site must remain easy to update and deploy through GitHub plus Vercel or Netlify.
+Tayab is currently studying at the University of Sindh, Jamshoro, with expected graduation in December 2027. He works as a freelance video editor and is learning Node.js, Express.js, and Python. GitHub and Instagram are connected, and UPMS is in active development in its public repository. A profile photograph and some project assets are still pending. The site must remain easy to update and deploy through GitHub plus Vercel or Netlify.
 
 ## Capabilities and Constraints
 
-Required sections: home, about, career objective, education, technical skills, projects, project case study, experience/training, certifications/courses, achievements/awards, CV, professional profiles, contact, and a complete navigation/footer system.
+Required sections: home, about, career objective, education, technical skills, projects, project case study, experience/training, achievements/awards, CV, social profiles, contact, and a complete navigation/footer system. Certifications are intentionally omitted until there are completed credentials to show.
 
 Known skills: JavaScript, HTML, CSS, React.js, and MySQL. Node.js, Express.js, and Python are currently being learned and must not be presented as established skills. No skill percentages or fake progress bars. No Prisma anywhere in the skills.
 
-Only the UPMS concept was supplied as a project. The portfolio itself is a real second project, and the supplied freelance video editing experience is presented as creative practice. Missing links, screenshots, CV, photo, and profiles are clearly marked or hidden until supplied. Do not invent personal facts, achievements, or links.
+UPMS is an active academic project with a public repository, an SRS, UML diagrams, and early implementation slices. The portfolio itself is a real second project, and the supplied freelance video editing experience is presented as creative practice. Missing photos, UPMS screenshots, and awards are clearly marked or hidden until supplied. Do not invent personal facts, achievements, or links.
 
 ## Brand Commitments
 
@@ -43,12 +43,12 @@ Name: Tayab Shaikh. Professional headline: Software Engineering Student. Career 
 ## Evidence on Hand
 
 - Supplied biography and career direction.
-- Supplied UPMS concept and planned feature list.
+- UPMS repository with SRS, UML diagrams, and implementation slices.
 - Supplied skills categories and current learning technologies.
 - Supplied freelance video editing experience.
 - The portfolio being built in this repository.
 
-Absent: profile photo, GitHub URL, LinkedIn URL, CV file, project screenshots, completed certifications, awards, testimonials, and verified metrics. These must not be fabricated.
+Absent: profile photo, UPMS screenshots, awards, testimonials, and verified metrics. These must not be fabricated.
 
 ## Product Principles
 

@@ -6,7 +6,7 @@ export default function Achievements() {
   return (
     <Section
       id="achievements"
-      number="10"
+      number="09"
       title="Achievements & awards"
       intro={achievements.intro}
       className="achievements"

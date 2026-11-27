@@ -7,17 +7,17 @@ The site is built as a real, long-term portfolio, not a static assignment mockup
 ## Live site and source
 
 - **Live URL:** _Add the Vercel or Netlify production URL here after deployment._
-- **GitHub repository:** _Add the public repository URL here after publishing._
+- **GitHub repository:** <https://github.com/tayabshaikh143-gif/portfolio>
 - **Local development:** `http://localhost:5173`
 
 ## What is included
 
 - One-page responsive portfolio with a considered visual system called “Field Index”
-- Required sections: home, about, career objective, education, technical skills, projects, project case study, experience and training, certifications and courses, achievements and awards, résumé, professional profiles, contact, and navigation/footer
-- A featured UPMS case study covering context, role, planned scope, design decisions, open questions, and next steps
+- Required sections: home, about, career objective, education, technical skills, projects, project case study, experience and training, achievements and awards, résumé, social profiles, contact, and navigation/footer
+- A featured UPMS case study covering context, role, scope, design decisions, open questions, and next steps, with a link to the live repository
 - Three project cards: UPMS, this portfolio, and freelance video editing, including a real screenshot of the current portfolio build
 - A generated one-page CV with both a PDF download and a browser preview
-- Honest empty states for certifications, awards, GitHub, and LinkedIn while those details are unavailable
+- Connected GitHub and Instagram profiles, with an honest empty state for awards until verifiable milestones are available
 - Functional contact form that prepares a pre-filled email without a backend or data collection
 - Inline, accessible form validation with field-level errors and focus management
 - Copy-email action with accessible status feedback
@@ -87,8 +87,8 @@ Edit `src/data/profile.js`:
 ```js
 photo: "/images/tayab-shaikh.jpg",
 socials: {
-  github: "https://github.com/your-username",
-  linkedin: "https://www.linkedin.com/in/your-username",
+  github: "https://github.com/tayabshaikh143-gif",
+  instagram: "https://www.instagram.com/ttxplays/",
 },
 site: {
   url: "https://your-domain.example",
@@ -96,10 +96,10 @@ site: {
 ```
 
 - Add a profile photograph to `public/images/` and set `profile.photo` to its public path. Until then, the site uses a monogram avatar. Update `photoAlt` too.
-- Add GitHub and LinkedIn URLs in `profile.socials`. The interface will automatically switch the placeholder cards and footer entries to working links.
+- GitHub and Instagram are connected. Update their URLs in `profile.socials` if either profile changes. LinkedIn is intentionally not shown.
 - Update the email, university, department, degree, expected graduation, availability statement, CV path, or CV update date in the same file.
 
-### About, objective, education, skills, experience, and credentials
+### About, objective, education, skills, experience, and achievements
 
 Edit `src/data/content.js`. The file is grouped by section and uses plain objects and arrays. Update the existing copy without inventing details.
 
@@ -117,7 +117,7 @@ Edit `src/data/projects.js`.
 
 - The portfolio project card uses `public/images/portfolio-preview.webp` as a real screenshot of the current build. To replace it, capture a fresh screenshot at 1440×930, export it as WebP, save it there, and update `coverImageWidth` / `coverImageHeight` in `src/data/projects.js`.
 - Add real public links to a project's `links` array only when they are live. Internal links use `internal: true`.
-- Update the UPMS status, stack, features, and case study details as the project moves into implementation.
+- UPMS is now linked to its public repository and marked as in development. Keep its status, stack, features, and case study details current as implementation continues.
 - The third project card represents the supplied freelance video editing experience. It is labelled as creative practice, not presented as a software application.
 - The social preview image is `public/og-image.png`. Replace it if the visual identity changes; keep the 1200×630 dimensions referenced in `index.html`.
 
@@ -141,13 +141,12 @@ The current PDF was generated from `resume.html` using the information supplied 
 These are intentionally not invented in the current build:
 
 - [ ] A profile photograph
-- [ ] Public GitHub URL
-- [ ] LinkedIn URL
-- [ ] Real project screenshots and repository/demo links
-- [ ] Any completed certifications or awards
+- [ ] Real UPMS screenshots for the project card and case study
+- [ ] Any completed awards or recognitions
 - [ ] A production live URL
-- [ ] The GitHub repository URL
 - [ ] Verified dates for the freelance video editing work, if they should be shown
+
+GitHub, Instagram, the UPMS repository, and the portfolio repository are already connected. The certifications section was removed because there are no completed certificates to list.
 
 When a fact is not available, keep the honest placeholder. A portfolio is stronger with a clearly marked gap than a fabricated credential.
 
@@ -166,7 +165,7 @@ When a fact is not available, keep the honest placeholder. A portfolio is strong
 
 ## Deploy with Vercel
 
-1. Create a public GitHub repository containing this project.
+1. Use the existing public repository: <https://github.com/tayabshaikh143-gif/portfolio>.
 2. Sign in to Vercel and choose **Add New → Project**.
 3. Import the GitHub repository.
 4. Vercel should detect **Vite**. If it does not, set:
@@ -179,7 +178,7 @@ When a fact is not available, keep the honest placeholder. A portfolio is strong
 
 ## Deploy with Netlify
 
-1. Push the repository to GitHub.
+1. The repository is already published on GitHub.
 2. In Netlify, choose **Add new site → Import an existing project**.
 3. Select the repository.
 4. Use:
@@ -187,15 +186,14 @@ When a fact is not available, keep the honest placeholder. A portfolio is strong
    - **Publish directory:** `dist`
 5. Deploy and test in a private/incognito window.
 
-## Publish the repository
+## Update the repository
+
+The repository is already published at <https://github.com/tayabshaikh143-gif/portfolio>. To push future changes:
 
 ```bash
-git init
 git add .
-git commit -m "Build professional portfolio"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-git push -u origin main
+git commit -m "Describe the change"
+git push origin main
 ```
 
 Do not commit passwords, API keys, tokens, or private information. This project has no secrets.
@@ -210,13 +208,12 @@ Do not commit passwords, API keys, tokens, or private information. This project 
 - [x] Three project cards with problem, approach, scope, stack where applicable, and links where available
 - [x] Featured UPMS case study with role, process, decisions, challenges/open questions, and honest outcome
 - [x] Experience and training, including freelance video editing and academic experience
-- [x] Certifications and courses section with honest current status
 - [x] Achievements and awards section with honest current status
 - [x] Downloadable PDF CV and browser preview
-- [x] GitHub and professional profiles section with no fabricated links
+- [x] GitHub and Instagram profiles connected, with no fabricated links
 - [x] Contact section with direct email and mailto-based form
 - [x] Header, mobile menu, footer, working section links, and copyright
-- [ ] GitHub repository published
+- [x] GitHub repository published
 - [ ] Vercel or Netlify deployment connected and live
 
 ## Design notes

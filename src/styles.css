@@ -2613,7 +2613,11 @@ section[id] {
   line-height: 1.45;
 }
 
-.case-study__aside .text-link {
+.case-study__aside-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.85rem;
   margin-top: 1.5rem;
 }
 
@@ -2936,85 +2940,6 @@ section[id] {
   margin-top: 0.28rem;
   color: var(--muted);
   font-size: 0.8rem;
-  line-height: 1.55;
-}
-
-/* ---------- Credentials ---------- */
-
-.credentials__grid {
-  display: grid;
-  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-  gap: clamp(2rem, 5vw, 4.5rem);
-  align-items: start;
-}
-
-.credentials__status {
-  padding: clamp(1.5rem, 3vw, 2.25rem);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-md);
-  background: var(--surface);
-  box-shadow: inset 0 3px 0 var(--accent);
-}
-
-.credentials__icon {
-  display: grid;
-  width: 44px;
-  height: 44px;
-  place-items: center;
-  border: 1px solid var(--line);
-  border-radius: 50%;
-  background: var(--tint);
-  color: var(--accent-strong);
-}
-
-.credentials__icon svg {
-  width: 18px;
-  height: 18px;
-}
-
-.credentials__status h3 {
-  max-width: 20ch;
-  margin-top: 1.25rem;
-  font-size: clamp(1.4rem, 2.2vw, 1.85rem);
-  line-height: 1.12;
-  letter-spacing: -0.03em;
-}
-
-.credentials__status p {
-  max-width: 48ch;
-  margin-top: 0.7rem;
-  color: var(--muted);
-  font-size: 0.84rem;
-  line-height: 1.65;
-}
-
-.credentials__current {
-  padding-top: 0.35rem;
-}
-
-.credentials__list {
-  margin-top: 1rem;
-  border-top: 1px solid var(--line-strong);
-  list-style: none;
-}
-
-.credentials__list li {
-  display: grid;
-  grid-template-columns: 2rem minmax(0, 1fr);
-  gap: 0.75rem;
-  padding-block: 0.9rem;
-  border-bottom: 1px solid var(--line);
-}
-
-.credentials__list span {
-  color: var(--accent-strong);
-  font-size: 0.63rem;
-  font-variant-numeric: tabular-nums;
-}
-
-.credentials__list p {
-  color: var(--muted);
-  font-size: 0.84rem;
   line-height: 1.55;
 }
 
@@ -4019,7 +3944,6 @@ a.profile-card:hover {
 
   .about__layout,
   .objective__layout,
-  .credentials__grid,
   .achievements__layout,
   .contact__layout {
     grid-template-columns: minmax(0, 1fr);
@@ -4324,7 +4248,6 @@ a.profile-card:hover {
     margin-top: 0.8rem;
   }
 
-  .credentials__grid,
   .achievements__layout {
     gap: 2rem;
   }

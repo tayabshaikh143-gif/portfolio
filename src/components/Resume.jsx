@@ -12,7 +12,7 @@ export default function Resume() {
   return (
     <Section
       id="resume"
-      number="11"
+      number="10"
       title="Résumé"
       intro="A concise, printable overview of my education, current skills, project work, and experience."
       className="resume"

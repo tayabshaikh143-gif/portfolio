@@ -7,7 +7,6 @@ import Skills from "./components/Skills";
 import Projects from "./components/Projects";
 import CaseStudy from "./components/CaseStudy";
 import Experience from "./components/Experience";
-import Certifications from "./components/Certifications";
 import Achievements from "./components/Achievements";
 import Resume from "./components/Resume";
 import Profiles from "./components/Profiles";
@@ -35,7 +34,6 @@ export default function App() {
         <Projects />
         <CaseStudy />
         <Experience />
-        <Certifications />
         <Achievements />
         <Resume />
         <Profiles />
