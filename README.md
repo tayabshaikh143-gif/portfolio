@@ -16,7 +16,7 @@ The site is built as a real, long-term portfolio, not a static assignment mockup
 - One-page responsive portfolio with a considered visual system called “Field Index”
 - Required sections: home, about, career objective, education, technical skills, projects, project case study, experience and training, achievements and awards, résumé, social profiles, contact, and navigation/footer
 - A featured UPMS case study covering context, role, scope, design decisions, open questions, and next steps, with a link to the live repository
-- Three project cards: UPMS, this portfolio, and freelance video editing, including a real screenshot of the current portfolio build
+- Three project cards: UPMS, QueueFlow, and ShelfSentry, with real screenshots, live demo links, and source repositories
 - A four-image UPMS build gallery in the case study showing the admin dashboard, passenger booking, staff boarding console, and e-ticket receipt
 - A real black-and-white portrait in the About section, alongside the `TS` monogram focus map
 - A generated one-page CV with both a PDF download and a browser preview
@@ -121,10 +121,10 @@ Skill rules currently reflected in the design:
 Edit `src/data/projects.js`.
 
 - The UPMS case-study gallery uses real screenshots from the working app, stored in `public/images/upms/`. The project cover remains an original system-overview graphic. To replace the gallery, copy fresh screenshots from `D:\Tayab Shaikh\UPMS\docs\screenshots`, export them as WebP at 1440px wide, and update the image dimensions and captions in `src/data/projects.js`.
-- The portfolio project card uses `public/images/portfolio-preview.webp` as a real screenshot of the current build. To replace it, capture a fresh screenshot at 1440×930, export it as WebP, save it there, and update `coverImageWidth` / `coverImageHeight` in `src/data/projects.js`.
+- QueueFlow and ShelfSentry use real screenshots from their live GitHub Pages demos, stored in `public/images/projects/`. To replace them, capture a fresh screenshot at 1440×900, export it as WebP, and update `coverImageWidth` / `coverImageHeight` in `src/data/projects.js`.
 - Add real public links to a project's `links` array only when they are live. Internal links use `internal: true`.
-- UPMS is now linked to its public repository and marked as in development. Keep its status, stack, features, and case study details current as implementation continues.
-- The third project card represents the supplied freelance video editing experience. It is labelled as creative practice, not presented as a software application.
+- UPMS is linked to its public repository and marked as in development. Keep its status, stack, features, and case study details current as implementation continues.
+- QueueFlow and ShelfSentry are live on GitHub Pages. Keep their demo and repository links current if the projects move.
 - The social preview image is `public/og-image.png`. Replace it if the visual identity changes; keep the 1200×630 dimensions referenced in `index.html`.
 
 ### Navigation
@@ -147,7 +147,7 @@ The current PDF was generated from `resume.html` using the information supplied 
 These are intentionally not invented in the current build:
 
 - [x] A profile photograph
-- [x] Real UPMS screenshots for the case study
+- [x] Real screenshots for the UPMS case study and the QueueFlow and ShelfSentry cards
 - [ ] Any completed awards or recognitions
 - [ ] A production live URL
 - [ ] Verified dates for the freelance video editing work, if they should be shown
@@ -236,7 +236,7 @@ Do not commit passwords, API keys, tokens, or private information. This project 
 
 The visual direction is **Field Index**: a working index for an engineer in formation. It uses warm stone paper, deep forest ink, signal orange, display typography from Bricolage Grotesque, body typography from Schibsted Grotesk, numbered rails, and schematic project covers. The design intentionally avoids dashboard-style skill bars, fake metrics, sponsored claims, and generic card walls.
 
-The UPMS cover, video project cover, focus map, and monogram are original HTML/CSS/SVG work. The About portrait is a real black-and-white photograph of Tayab, and the UPMS case-study gallery and portfolio project cover are real screenshots of the working builds.
+The UPMS cover, focus map, and monogram are original HTML/CSS/SVG work. The About portrait is a real black-and-white photograph of Tayab. The UPMS case-study gallery, QueueFlow cover, and ShelfSentry cover are real screenshots of the working apps.
 
 ## Credits
 
